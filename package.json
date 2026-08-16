@@ -1,0 +1,38 @@
+{
+  "name": "dsh-plugin-local-vision",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 本地视觉插件：通过 LM Studio 本地视觉模型描述图片/截图，全本地、无云端依赖。提供 vision_describe 工具（Node 原生后端，可选 Python 压缩后端）。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "lm-studio",
+    "vision",
+    "local",
+    "qwen3-vl"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6"
+  }
+}
