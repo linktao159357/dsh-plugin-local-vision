@@ -32,7 +32,7 @@ npm install dsh-plugin-local-vision
   name: dsh-plugin-local-vision
   config:
     baseUrl: http://127.0.0.1:1234
-    model: qwen3-vl-8b-instruct-abliterated-v2.0
+    model: qwen3-vl-8b
     # timeoutMs: 600000
     # maxBytes: 10485760
     # pythonPath: 留空则用 Node 后端；填解释器绝对路径则用 Python 后端
